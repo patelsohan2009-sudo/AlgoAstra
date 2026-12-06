@@ -1,0 +1,6 @@
+{
+  "name": "Neptune â€” Autonomous AI Chief of Staff",
+  "description": "Private family office orchestration for mail triage, smart day planning, bills and refunds, legal form preparation, and human-in-the-loop approvals.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
